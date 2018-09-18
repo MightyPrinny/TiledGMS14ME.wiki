@@ -126,7 +126,7 @@ flipping it is necessary to make it work in tiled.
 
 The automaper works using rules(regular maps with a special structure) and a rules.txt file in the folder that contains our map that lists the relative paths to the rules that will be used.
 
-To make a new rule click Map-> New AutoMap Object Mapping rule. Ask you to select a tileset file, select one and a new map will be created.
+To make a new rule click Map-> New AutoMap Object Mapping rule. The program will ask you to select a tileset file, select one and a new map will be created.
 
 ![](https://lh6.googleusercontent.com/j_NA3Kc-NRl6oujysrJS9gf6OiIVNWWRthh2VgUJ3R56s7PL7gNfUbTIxwLlwAOOCWq4ne7zueIIDKKMN9Mov4pslZbnb0E4JvwQU-R-)
 
