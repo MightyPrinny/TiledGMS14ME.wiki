@@ -1,3 +1,5 @@
+Note: I wrote this so the wording might be weird.
+
 **Using Tiled as an external editor for MegamixEngine/MaGMML3**
 
 **What can I do with this?**
