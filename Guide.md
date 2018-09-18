@@ -10,7 +10,7 @@ If you are participating in MaGMML3 without custom assets(aside from custom musi
 
 **What do I need to get started?**
 
-You’ll need this fork of Tiled LINK HERE and all of your custom assets. In the case you are participating in MaGMML3 without custom assets you can also get the compiled MaGMML3 devkit from that link.  
+You’ll need this fork of Tiled and all of your custom assets. In the case you are participating in MaGMML3 without custom assets you can also get the compiled MaGMML3 devkit from that link.  
 
 Since you have to update the objects you can use within tiled and probably also have to update the variables that can be used in rooms loaded externally + compile the engine, this is not recommended to use if you’re adding new assets frequently.
 
