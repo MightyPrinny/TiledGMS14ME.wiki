@@ -197,7 +197,7 @@ Make sure you delete the line that plays music on the room creation code before 
 You can animate your tileset the usual way with objTileAnimation but there’s another option,
 Tiled has a built in tile animator which you can use, the exported room will use objLayerAnimation to animate your tiles, animations with the same speed and length per frame will use the same objLayerAnimation. This allows you to animate tiles without code and it removes loading times from your levels since the animation is generated when the level is exported instead of when the game starts, but the engine doesn’t have many tilesets that you can use with this feature.
 
-It’s important to note that the object setter doesn’t work with these animations and animations start at depth 2000000 by default. 
+It’s important to note that the object setter doesn't work with these animations and animations start at depth 2000000 by default, you can change this per tileset adding a custom property to your tileset called animationLayer or globally editing the animationLayer property of your map(the property use in the tileset has priority over this one).
 
 As an example here’s how you would animate tstChillMan which has all of its frames in the same image.
 
