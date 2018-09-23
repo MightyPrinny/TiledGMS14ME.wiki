@@ -207,15 +207,15 @@ As an example here’s how you would animate tstChillMan which has all of its fr
 
 First open the tileset and click on the movie projector icon
 
-![](https://lh5.googleusercontent.com/AHG4zHo3hSDvNevOjwCtLO44WBVLLPagdTKf3BDczrOvfUv_034RJBsgfuWIi8A_N5WFkmkAIVOgar79Kxby5Xa2WNOnDDBUD9EOmI5Q)
+![](https://image.ibb.co/hFTfu9/pasted_image_0_3.png)
 
 Here you can animate the selected tile individually, to animate the whole tileset select the first frame of animation.
 
-![](https://lh4.googleusercontent.com/-uy_oL6V6PabPwNEZNoSJ2NSFT2QhSrgShpd_ZIznPWwhq70zJVcHjwCFYn7Ztt7QfXkwqgk7z9MBssciAciZaxHU9UgFN8ehU1ymk5V)
+![](https://image.ibb.co/krKW1p/pasted_image_0_4.png)
 
 Now click Generate from selection, you have to specify weather the animation is on a horizontal or vertical strip and the amount of frames and the duration of each.
 
-![](https://lh5.googleusercontent.com/Toi9sL7_S-5TXPUAokhtzMG_dDd1omBbE9Bg-L4hO7QTaCVm0kOVCWR3Wjk_qWsVYHOg4bsjGMWtha0K21LG55NBPBzdimHgb9Cu_EoV)
+![](https://image.ibb.co/c1ZLu9/pasted_image_0_5.png)
 
 After that your tiles will be animated, now if you go back to your map the tiles will be animated, you can deactivate the animations in the map editor from the view menu if it bothers you.
 
