@@ -20,7 +20,9 @@ Since you have to update the objects you can use within tiled and probably also 
 
 After you extract everything you should get something like this:
 
-![](https://lh3.googleusercontent.com/CwAy-SVmbz7qqs5OzFDgwfx4-GX7v_TFWUZpdOv81TTn3HrpzJGQ1TJV_LR2MmXiUaM_nSV-7D903mNc3gAdV8__Ly7vN1Ot-nXXy9w)
+![](https://image.ibb.co/gRmdgp/unnamed.png)
+
+
 
 From now I’ll refer to this folder as the main folder.
 
@@ -40,11 +42,11 @@ Delete everything from the Objects folder in the main folder and copy your objec
 
 Now in Tiled click MegamixEngine->Generate Templates
 
-![](https://lh5.googleusercontent.com/7JfQOXZwSGv1ZRuNGDqE5l6UaTsgQUw4BXVgHbQwwiVFiatx74nqu0R2Dy0Ns9E8nv_chV2w5qXRC8AsNRJhXOTIgc5CEuLGJt0H5uE)
+![](https://image.ibb.co/mEyr1p/unnamed_1.png)
 
 Here you select the Objects folder from the main folder.
 
-![](https://lh5.googleusercontent.com/qSZApHIQa5naSv8GeTJB3LbPadrseWOoHVIpw8Adit2mNygPSGGpMF0ovRLCYGo9_BBKD7PiHkn1uDrLMmYfUv57cvxnkiTtg8H9k-Qs)
+![](https://image.ibb.co/nGmB1p/unnamed_2.png)
 
 (it’s recommended that you delete the templates folder first)
 
@@ -61,17 +63,17 @@ Accept and create a new map using the tmx format(don’t use room files,we will 
 
 Click on View->Object Types Editor
 
-![](https://lh5.googleusercontent.com/KEtCNfBG7xfHHQKAjT4I3rUnC1063BsEvmAVmiCU0gYiUpaL02A19N--VdOnzaxSt1MMFMjIffN_XjfloBpKlNuLxTNSjaXF8UQfbkU)
+![](https://image.ibb.co/fVzygp/unnamed_4.png)
 
 This will open a window, inside click File->Choose Object Types File… and select the types.xml file inside main folder/Objects
 
-![](https://lh6.googleusercontent.com/5pF2CyN6l8RoGjYIZUc3Qfu2S6mB2wqnTBdi7exv4XKAtCy-TNJ26Vp8SxsRPsExL_pRKd813KlZfitVTaVqdOgIHpY01aDTU7Iy4fQv)
+![](https://image.ibb.co/b4njMp/unnamed_5.png)
 
 After that close the window and go to View->Views and toolbars->Templates, this will show the templates dock, click the little folder icon in the bottom left corner of it, this will open another folder selection window, select main folder/Objects/templates
 
 After that you should see something like this:
 
-![](https://lh4.googleusercontent.com/-jsn1CD_iBQsZUbWME7wK_bU3t6O1nOpu7h1u1XBxmT6vZwAXmtrEqMdQouJ7_Y5fdG49fRxIyw-EOohkI8GrGYXdlgzX_TP8nqDnVk)
+![](https://image.ibb.co/dsZW1p/unnamed_6.png)
 
 **2. Making a level**
 
@@ -83,20 +85,20 @@ In game maker the default depth of layers is 1000000 and so is in Tiled, to chan
 
 To add the depth property select your tile layer and click the + sign in the properties dock
 
-![](https://lh6.googleusercontent.com/cf1hbKx7HuCWWvMA7NC9WdXB5GCfXi1TDsf_UTuBGKmtpWZF07vWh1FhQ5rxq7evWtzx6IZAb-dfNf3hM5gC80prYsbxW7lhCNQ6Wxij)
-![](https://lh3.googleusercontent.com/zzNFUFCQEU8Ffw7e69CdZVjHG5CrvD8YpFTa4IFUoiyNZVvgTu4jkE7tUt2oeEMj6H1E1C82XFMYeuv3PdHUXY8OyYtl7YVZSJgAnQY)
-![](https://lh3.googleusercontent.com/QTZRIWLybGCZXJWrLRa7U-nZxPJWk32aO_pPYrsdLOoxgarOcuhngXTti2b4EFEo-G9Jr_cMJMQdd9HR3X0O06m7UorFU_vZz7GlJ-k)
+![](https://image.ibb.co/dHG0u9/unnamed_7.png)
+![](https://image.ibb.co/nk35u9/unnamed_9.png)
+![](https://image.ibb.co/h3e9nU/unnamed_8.png)
 
 Create a new object layer, we need this to be able to place objects.
 To make sure views will be enabled in the exported game maker room, create an object with a generic object creation tool like the rectangle object tool and set its type to view
 
-![](https://lh4.googleusercontent.com/826OtJx25pMVfaunWEndiT7HFwLgg6WpGt3NuCB7Fl-3unX_sjibDt-Z8qp9dK8025AuxBfC8vCUewNtNlCUdxcHJ0NumxqxEgSe5us)
+![](https://image.ibb.co/h0Lku9/unnamed_10.png)
 
 In order to place tiles we need a tileset, add a new one going to File->New Tileset, make sure the tile size is 16x16 and set the source image of the tileset 
 
-![](https://lh5.googleusercontent.com/7H4KBwBUNzgC2rU9zFLWOiZwR2ra21GwI8HFHJdOS8BYn0UhS6006o3-PdKR2ldQQoDje7YEe2wzGHNx9aB6ptvGALPE1xz29LH75VeT)
-![](https://lh3.googleusercontent.com/-sOsZ7Z3Kk7LnzUkuc-7dtlQnmQO4RI6fWw8BoTH1VTkJDvJ4k31H8ZcoNwNlnOrB4IENaGE2l4TNJ8SA7QdgCAIbjqqBJXYRly6z1sp)
-![](https://lh6.googleusercontent.com/oL2oj47_QIDMfIo4T14xrioGC7D5ZqhubLCwD6xsSBlt0PyyD-aQ2Ao5guEPoIOWwWWXzEMLVslNv0OvgOpcv9u5ht3DvK4MpwrhcoVA)
+![](https://image.ibb.co/n22b1p/unnamed_11.png)
+![](https://image.ibb.co/cAHyE9/unnamed_12.png)
+![](https://image.ibb.co/dZOG1p/unnamed_13.png)
 
 The tileset must have the name of its resource in game maker, which is the default, save it and it should now be available in your map(don’t close the tab that opens after you save the tileset).
 
@@ -110,17 +112,17 @@ Now we are going to setup collision for this tileset, for this you have two opti
 
 In an isolated part of your level place the part of the tileset that will have collision.
 
-![](https://lh6.googleusercontent.com/RgnBXYvlb1Im4Bzm41j-jBvXpoI6er-wybon2u1qWZz3nUdqWNyPYSkr1LMBfbdhswNxjGghQn99jHMSTKLmzurQxjp50PvSov19Uvx8)
+![](https://image.ibb.co/dDYG1p/unnamed_14.png)
 
  And add the collision objects on top of it, in order to do this select an object layer and use the template tool, now select a template from the templates dock and place the collision objects.
 
-![](https://lh3.googleusercontent.com/c-GvUdmQlfUOA6xgD0JzIluMCioZ6fkL76iymVVGZaDAqHGW4-iik5XJOhYRq8ixkJ8n0VQ-oTnzMSziwYdkGqfV-5mV41vc8Mw6iJX3)
+![](https://image.ibb.co/n7VJE9/unnamed_15.png)
 
 Note: Animated boss doors aren’t supported that’s why I used the other boss door in the corner.
 
 Finally add an object setter over the top left corner of the tileset and flip it vertically
 
-![](https://lh3.googleusercontent.com/SyWlCdWbjup7XjswWL8MKBcqF25DvRNwzeSJmFtQthSeFwhKnuDbt-9yVoUbrs-aeStABVzpbkV43cJz45IIsbYSL0hSTEmCrqAaayju)
+![](https://image.ibb.co/gM3G1p/unnamed_16.png)
 
 flipping it is necessary to make it work in tiled.
 
@@ -130,22 +132,22 @@ The automaper works using rules(regular maps with a special structure) and a rul
 
 To make a new rule click Map-> New AutoMap Object Mapping rule. The program will ask you to select a tileset file, select one and a new map will be created.
 
-![](https://lh6.googleusercontent.com/j_NA3Kc-NRl6oujysrJS9gf6OiIVNWWRthh2VgUJ3R56s7PL7gNfUbTIxwLlwAOOCWq4ne7zueIIDKKMN9Mov4pslZbnb0E4JvwQU-R-)
+![](https://image.ibb.co/fbCb1p/pasted_image_0.png)
 
 You’ll see that the whole tileset has been spitted and now we have three layers of which two have an underscore at the end of their name. The names of these two underscored layers is very important, after the underscore you must put the name of a layer in your map, in input you use the name of the layer that contains the tiles that will be maped and the name on output is the name of the layer were the new objects will be generated in your map, if the layer you used in output doesn’t exists it will be created.
 
-![](https://lh3.googleusercontent.com/egp6F_S3oULlo3rJBG8pr-rxCPoZbuWSYwWMJGj7xV52CxsV5lPex_qZRrkGXu8kCfdmz5QrauCES6ClOMUnAPZsaZJio8nqGzOpB6o)
+![](https://image.ibb.co/iivJE9/pasted_image_0_1.png)
 
 Now place the objects you want to map over their corresponding tile
 As seen in the screenshot, I added isTile = true; to the boss door creation code, this makes it use the tiles its placed on instead of its default sprite.
 
-![](https://lh4.googleusercontent.com/5aMy6b4kZ3SFXxj9sL-IrMdwUmwUhu5-WvkgK1KkJBIkGeEKCe5WR2a-ZUuXAiv8F3gKYVcv4s2xJRmzcvX3ZE3bVl1uJ46vs8li2tVs)
+![](https://image.ibb.co/co4dE9/unnamed_17.png)
 
 Now we have to save the map, for the sake of simplicity I’ll save it in the same folder as the level map as collision.tmx.
 
 Now in the same folder as your map create a rules.txt file, this file lists the path to your collision rules, since we can use relative paths in this case I’ll just write collision.tmx.
 
-![](https://lh5.googleusercontent.com/CaHjIFptgrvcbR-tUWtRwXuRH99-5JDZ6CHOSMo1d7L89oQJJ_-lz2txs72iV6MbrlgOLVF-Rlzzbs7eHobA3E3bYXJ2JyyW5fa-fuU)
+![](https://image.ibb.co/nw577U/unnamed_18.png)
 
 Now you can generate collision over your map pressing a or using the option Map->AutoMap.
 Make sure you delete the previously generated objects before generating them otherwise you’ll end up with duplicates.
@@ -160,23 +162,23 @@ The first objects we are going to place is objDefaultSpawn which is in the Level
 
 You can hold ctrl while you’re placing the object to temporarily halve the snapping grid.
 
-![](https://lh6.googleusercontent.com/Y7Bs_c2G0x0VLRa_KD7KKIVsB4XF3gLw-y7TLaiXmER-Oh918zfq7OvK0zWCP15E4B5ECOLa_LIJEvNOSNTaa_SdSwAGYbuoXn1oHvue)
+![](https://image.ibb.co/b2Yfu9/unnamed_19.png)
 
 That should be enough to test the level, now click MegamixEngine->run. The first time you do this in a level will ask you to export the level, make sure you save it as a game maker room file inside the folder with your compiled megamix engine exe, it can be in a sub folder, if you mess this up just click File->export as. After exporting the room file the executable you previously set in preferences will run and open your level automatically.
 
-![](https://lh4.googleusercontent.com/gN7KByR0sPETzSbmAdDC4tlvAbtd6AKm429Atzf6IlJ_dgDyFQZGzgDNso8F1AUA79saGLKp0EFSkqwxmOyE2Q4bor_r4S-1wJsQcqIQ)
+![](https://image.ibb.co/mfUaSU/unnamed_20.png)
 
 **Creation code**
 
 Lets add an enemy and creation code, for this example I’ll use fire totems. These enemies have a variable that alters their size, as seen in https://megamixengine.github.io/objects/objFireTotem.html this variable is called size, they also have a col variable that changes their color.
 
-![](https://lh4.googleusercontent.com/W6Ev5wXOYtI68P_Ai5LfsncfpQ189HEr1cYeTfhV-Un9FVqo_6wzZHJ3Pq1iMhtC5E09UM4ULVbHzVuhPlksQ2iIBuil1W1WeSCzjgQX)
+![](https://image.ibb.co/dHtr1p/unnamed_21.png)
 
 to add creation code select an object and change their code custom property in the properties dock.
 
-![](https://lh6.googleusercontent.com/jwlf91ySG79peGR0WpTARxGERhalOY9Ym8eNFJuT2vgnpyh0xddjJxMzlh-j618ZbfdNSH-sI43_WSm-d3wurzBE5BQgO92J30h_zgIC)
+![](https://image.ibb.co/ioZmZ9/unnamed_22.png)
 
-![](https://lh3.googleusercontent.com/iAr55EWBqYMXTXBcZgobaSt_nFrs-oHoWGAGiAfjqPDVi81yNnY62lYY2LrWwy7k_HYbAT1dSZ0z3wSW9s_dV1t0lWAxIhP4zg0l4MPu)
+![](https://image.ibb.co/gfUaSU/unnamed_23.png)
 
 **Adding music**
 
@@ -186,11 +188,11 @@ To add custom music just copy your music file into the music folder inside the f
 
 If you don’t remember the script you can use the option MegamixEngine->Add Music To Creation Code, this opens a window where you can input all of the values for the script.
 
-![](https://lh3.googleusercontent.com/Niu7CLTgZad82y5kjsLRNis2PkXiVxgPJbUgVqFeoLIwzf2EI3ExZobXN3iVBjoMvCl_XAVDlBta_aDcMLSsnaYFIHhsaXMSfz2bBHz5)
+![](https://image.ibb.co/b4EW1p/pasted_image_0_2.png)
 
 here’s an example:
 
-![](https://lh5.googleusercontent.com/bIEvr87tx_ejuyDpDJwooYqdD2ncPuAOoM5uzrCx0K0KGQTJkWkovlLyT5s8iYYoRF419ijq_pAPlOesnTCKIKxy0mTDL5_bnAGB5UBC)
+![](https://image.ibb.co/gbMQu9/pasted_image_0_6.png)
 
 Make sure you delete the line that plays music on the room creation code before using this again, this will just add the necessary line of code in a new line on your current room creation code.
 
