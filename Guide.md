@@ -2,7 +2,7 @@ Note: I wrote this so the wording might be weird.
 
 Note 2: To lock weapons use `setWeaponLocked(objWeaponName,true/false)` and to set the weakness of objDestroyableBlock use `weakness = ds_map_find_value(global.weaponID,objWeaponName)`
 
-Note 3: If you generated templates without the game maker project file and then generate them again with a project file, tiled will give you template not found errors after loading a level made before the new organized templates were generated, to solve this either import the last game maker room you exported or locate each template one by one. This might also happen if you moved an object from one folder to another inside game maker's resource tree decided to generate the templates again, in this last case the error is easily fixed by locating the template files manually since only one or a few files were affected.
+Note 3: If you generated templates without the game maker project file and then generate them again with a project file, tiled will give you template not found errors after loading a level made before the new organized templates were generated, to solve this either import the last game maker room you exported or locate each template one by one. This also happens if you move a level from one folder to another. This might also happen if you move an object from one folder to another inside game maker's resource tree and generate the templates again afterwards, in this last case the error is easily fixed by locating the template files manually since only one or a few files were affected.
 
 
 **Using Tiled as an external editor for MegamixEngine/MaGMML3**
