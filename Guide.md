@@ -1,5 +1,8 @@
 Note: I wrote this so the wording might be weird.
 
+Note 2: To lock weapons use `setWeaponLocked(objWeaponName,true/false)` and to set the weakness of objDestroyableBlock use `weakness = ds_map_find_value(global.weaponID,objWeaponName)`
+
+
 **Using Tiled as an external editor for MegamixEngine/MaGMML3**
 
 **What can I do with this?**
@@ -38,7 +41,7 @@ for this just copy your backgrounds/images folder from your project and replace 
 
 **Adding custom objects**
 
-Delete everything from the Objects folder in the main folder and copy your objects and sprites folder from your project and your project file into the Objects folder from the main folder.
+Delete everything from the Objects folder in the main folder and copy your objects and sprites folder from your project **and your project file** into the Objects folder from the main folder, if you don't copy your project file all templates will be in the same folder.
 
 Now in Tiled click MegamixEngine->Generate Templates
 
